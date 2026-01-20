@@ -1,0 +1,67 @@
+@font-face {
+    font-family:dl ;
+    src: url(Deltha.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+     width: 100%;
+}
+
+#head{
+   
+    padding: 40px;
+    background-color: rgba(26, 25, 41, 0.932);
+    text-align: center;
+    color: white;
+}
+body{
+    background-color: whitesmoke;
+}
+
+.sec{
+    background-color: white;
+    text-align: center;
+    padding:50px;
+    width: 80%;
+    margin:20px auto;
+   
+}
+.HEAD{
+    background-color: lightblue;
+    padding: 40px;
+    text-align: center;
+  width: 80%;
+  margin: 10px auto;
+}
+.box{
+    background-color: white;
+    margin: 10px auto;
+    width: 800PX;
+}
+ 
+#foot{
+    background-color: rgb(19, 18, 29);
+    padding: 40px;
+    text-align: center;
+    color: white;
+}
+.ff{
+    font-family: dl;
+}
+
+#sk{
+    background-color: rgba(219, 219, 20, 0.658);
+}
+
+#pr{
+    background-color: rgba(238, 130, 238, 0.377);
+}
+#cm{
+    background-color: lightgreen;
+}
